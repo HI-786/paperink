@@ -16,8 +16,8 @@ export default function Setup() {
   const amount = (() => { try { return parseEther(reserve); } catch { return null; } })();
   const check = () => run("check", async () => {
     const s = await getSigner();
-    const [bal, fee] = await Promise.all([s.provider.getBalance(s.address), s.provider.getFeeData()]);
-    setCost({ who: s.address, bal, gas: GAS * (fee.maxFeePerGas ?? fee.gasPrice) });
+    const [bal, price] = await Promise.all([s.provider.getBalance(s.address), s.provider.send("eth_gasPrice", [])]);
+    setCost({ who: s.address, bal, gas: (GAS * BigInt(price) * 3n) / 2n }); // half extra, because prices move
   });
   const deploy = () => run("deploy", async () => {
     const s = await getSigner();

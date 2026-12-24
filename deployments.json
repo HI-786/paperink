@@ -1,4 +1,31 @@
 {
+  "137": {
+    "owner": "0x0Df2CB95b611175555f2759b38BD33621cA3C715",
+    "signer": "0x2E19B759a2eE388d7A2c15D1C57bB5958607Ba4B",
+    "token": {
+      "address": "0xA20741a8AaDea107fd9131F87FB6b4Eb3faEC785",
+      "tx": "0x9c3844d9d7b66ecf5ebe2fc61dd789bd2495fb76ea42088fa856ff549f0d2150",
+      "args": [
+        "0x2E19B759a2eE388d7A2c15D1C57bB5958607Ba4B"
+      ]
+    },
+    "nft": {
+      "address": "0xD2C248DBadB0c6bFf9AFE52DEF9cf91855f5cc04",
+      "tx": "0x4044aab1289f883b8e53afa73a59ee79672e59b6c94e5590aaf33621189cbe09",
+      "args": [
+        "0xA20741a8AaDea107fd9131F87FB6b4Eb3faEC785",
+        "0x2E19B759a2eE388d7A2c15D1C57bB5958607Ba4B"
+      ]
+    },
+    "exchange": {
+      "address": "0xF9cDe1700501715bAB23544f17fa92BB74E8D69D",
+      "tx": "0x474adc6a37bd139c7c5f958398e3d345bb09aa479abacde5c304861700fd3f9b",
+      "args": [
+        "0xA20741a8AaDea107fd9131F87FB6b4Eb3faEC785"
+      ]
+    },
+    "stockTx": "0xb03d87955905027179035ac05f340d4b9531f4031677bf4422ee3bec8ce2c896"
+  },
   "31337": {
     "owner": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
     "signer": "0x2E19B759a2eE388d7A2c15D1C57bB5958607Ba4B",

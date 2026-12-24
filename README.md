@@ -6,19 +6,19 @@ A social drawing game on Polygon. Players draw, collect likes, earn the INK toke
 
 | Item | Value |
 |---|---|
-| Live game URL | _add after deployment_ |
+| Live game URL | https://paperink-tau.vercel.app |
 | Network | Polygon Mainnet (chain 137) |
 | Token | PaperInk (INK) |
-| INK token contract | _add_ |
-| Artwork NFT contract | _add_ |
-| Exchange contract | _add_ |
-| Token deployment transaction | _add_ |
-| NFT deployment transaction | _add_ |
-| Exchange deployment transaction | _add_ |
+| INK token contract | [0xA20741a8AaDea107fd9131F87FB6b4Eb3faEC785](https://polygonscan.com/address/0xA20741a8AaDea107fd9131F87FB6b4Eb3faEC785) |
+| Artwork NFT contract | [0xD2C248DBadB0c6bFf9AFE52DEF9cf91855f5cc04](https://polygonscan.com/address/0xD2C248DBadB0c6bFf9AFE52DEF9cf91855f5cc04) |
+| Exchange contract | [0xF9cDe1700501715bAB23544f17fa92BB74E8D69D](https://polygonscan.com/address/0xF9cDe1700501715bAB23544f17fa92BB74E8D69D) |
+| Token deployment transaction | [0x9c3844d9d7b66ecf5ebe2fc61dd789bd2495fb76ea42088fa856ff549f0d2150](https://polygonscan.com/tx/0x9c3844d9d7b66ecf5ebe2fc61dd789bd2495fb76ea42088fa856ff549f0d2150) |
+| NFT deployment transaction | [0x4044aab1289f883b8e53afa73a59ee79672e59b6c94e5590aaf33621189cbe09](https://polygonscan.com/tx/0x4044aab1289f883b8e53afa73a59ee79672e59b6c94e5590aaf33621189cbe09) |
+| Exchange deployment transaction | [0x474adc6a37bd139c7c5f958398e3d345bb09aa479abacde5c304861700fd3f9b](https://polygonscan.com/tx/0x474adc6a37bd139c7c5f958398e3d345bb09aa479abacde5c304861700fd3f9b) |
 | NFT token ID | _add_ |
 | Mint transaction | _add_ |
 | Swap transaction | _add_ |
-| Public wallet | _add_ |
+| Public wallet | [0x0Df2CB95b611175555f2759b38BD33621cA3C715](https://polygonscan.com/address/0x0Df2CB95b611175555f2759b38BD33621cA3C715) |
 
 The game's **On-chain proof** page shows all of these except the swap transaction.
 
